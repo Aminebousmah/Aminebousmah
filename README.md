@@ -36,7 +36,9 @@
     more projects &nbsp;→&nbsp;
     <a href="https://github.com/Aminebousmah/Matchscape">Matchscape</a> &nbsp;·&nbsp;
     <a href="https://github.com/Aminebousmah/Tribara">Tribara</a> &nbsp;·&nbsp;
-    <a href="https://github.com/Aminebousmah/HowDrawaBox">HowDrawaBox</a>
+    <a href="https://github.com/Aminebousmah/HowDrawaBox">HowDrawaBox</a> &nbsp;·&nbsp;
+    <a href="https://github.com/Aminebousmah/HowDrawComics">HowDrawComics</a> &nbsp;·&nbsp;
+    <a href="https://github.com/Aminebousmah/SpeakDarija">SpeakDarija</a>
   </sub>
 </p>
 
